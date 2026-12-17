@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0455-assign-cookies) |
 | [0473-matchsticks-to-square](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0473-matchsticks-to-square) |
 | [0494-target-sum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0494-target-sum) |
+| [0566-reshape-the-matrix](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0566-reshape-the-matrix) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0860-lemonade-change](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0881-boats-to-save-people) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0067-add-binary) |
+| [0566-reshape-the-matrix](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0566-reshape-the-matrix) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0079-word-search) |
+| [0566-reshape-the-matrix](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0566-reshape-the-matrix) |
 | [1254-number-of-closed-islands](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1254-number-of-closed-islands) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Manacher
