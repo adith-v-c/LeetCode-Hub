@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0189-rotate-array) |
 | [0216-combination-sum-iii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0216-combination-sum-iii) |
+| [0219-contains-duplicate-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0239-sliding-window-maximum) |
 | [0455-assign-cookies](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0455-assign-cookies) |
 | [0473-matchsticks-to-square](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0473-matchsticks-to-square) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0219-contains-duplicate-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0239-sliding-window-maximum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Heap (Priority Queue)
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0219-contains-duplicate-ii) |
 | [1096-brace-expansion-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1096-brace-expansion-ii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
