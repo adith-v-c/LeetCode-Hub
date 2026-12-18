@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0090-subsets-ii) |
+| [0118-pascals-triangle](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0189-rotate-array) |
 | [0216-combination-sum-iii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0216-combination-sum-iii) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0055-jump-game) |
+| [0118-pascals-triangle](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0118-pascals-triangle) |
 | [0392-is-subsequence](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0392-is-subsequence) |
 | [0473-matchsticks-to-square](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0473-matchsticks-to-square) |
 | [0494-target-sum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0494-target-sum) |
