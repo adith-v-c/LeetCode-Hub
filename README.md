@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0189-rotate-array) |
 | [0216-combination-sum-iii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0216-combination-sum-iii) |
+| [0217-contains-duplicate](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0239-sliding-window-maximum) |
 | [0455-assign-cookies](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0455-assign-cookies) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0217-contains-duplicate) |
 | [0455-assign-cookies](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0881-boats-to-save-people) |
 | [1096-brace-expansion-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1096-brace-expansion-ii) |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/0219-contains-duplicate-ii) |
 | [1096-brace-expansion-ii](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1096-brace-expansion-ii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ADITH6452003/LeetCode-Hub/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
